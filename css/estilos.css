@@ -1,14 +1,13 @@
-/* Reset global para evitar desbordamientos en pantalla */
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  background-color: #F4ECE1;
+  background-color: #F4ECE1 !important;
   background-image: url('../imagen/fondo.jpg');
   background-attachment: fixed;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: 'Nunito', sans-serif !important;
   max-width: 100%;
   overflow-x: hidden;
 }
@@ -39,6 +38,7 @@ header {
 }
 
 .rosa {
+  font-family: 'Fraunces', serif;
   color: #FFF3B0;
   background-color: transparent;
   font-size: 72px;
@@ -167,8 +167,8 @@ nav ul li a:hover::after {
   justify-content: space-between;
   align-items: stretch;
   gap: 24px;
-  width: 100%;
-  max-width: 1200px;
+  width: 95%;
+  max-width: 1600px;
   margin: 25px auto;
   padding: 0 15px;
 }
@@ -206,7 +206,7 @@ section:hover {
   border-left-color: #9E2A2B;
 }
 
-/* Fila interior para las 2 fotos */
+/* Fila interior para las 2 fotos (por si la conservas en otra página) */
 .fila-fotos {
   display: flex;
   flex-direction: row;
@@ -290,6 +290,7 @@ aside:hover {
 
 /* TEXTOS Y SUBTÍTULOS */
 .amarillo {
+  font-family: 'Fraunces', serif;
   color: #9E2A2B;
   background-color: #FDE8C8;
   border-radius: 6px;
@@ -327,6 +328,7 @@ footer iframe {
 }
 
 footer h2 {
+  font-family: 'Fraunces', serif;
   color: #FFF3B0;
   font-size: 20px;
 }
@@ -347,20 +349,27 @@ footer h2 {
   transform: scale(1.12);
 }
 
-/* 1. Haz que el contenedor principal ocupe casi todo el ancho de la pantalla */
-.contenedor-principal {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: stretch;
-  gap: 24px;
-  width: 95%;          /* Ocupa el 95% de la pantalla */
-  max-width: 1600px;   /* Permite que crezca mucho más en monitores grandes */
-  margin: 25px auto;
-  padding: 0 15px;
+/* =========================================================
+   PERSONALIZACIÓN DE COMPONENTES BOOTSTRAP (CLASE 9)
+   ========================================================= */
+.accordion-button:not(.collapsed) {
+  background-color: #FDE8C8;
+  color: #9E2A2B;
 }
 
-/* 2. Mantén el media query en 768px (solo para celulares/tablets) */
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(224, 159, 62, 0.35);
+}
+
+.accordion-body {
+  font-size: 15px;
+  color: #3E2723;
+  background-color: #FFFBF2;
+}
+
+/* =========================================================
+   MEDIA QUERY PARA CELULARES Y TABLETS
+   ========================================================= */
 @media (max-width: 768px) {
   .contenedor-principal {
     flex-direction: column;
@@ -374,4 +383,3 @@ footer h2 {
     font-size: 42px;
   }
 }
-   

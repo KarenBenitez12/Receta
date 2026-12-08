@@ -1,11 +1,22 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <title>RECETA COMIDA</title>
-    <link rel="stylesheet" href="./css/estilos.css">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RECETA COMIDA - Chipá</title>
+
+    <!-- 1. GOOGLE FONTS (Fraunces para títulos, Nunito para textos) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- 2. BOOTSTRAP 5.3.3 CSS VÍA CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- 3. HOJA DE ESTILOS PROPIA -->
+    <link rel="stylesheet" href="./css/estilos.css">
 </head>
+
 <body>
 
   <header>
@@ -15,122 +26,232 @@
     <!-- Contenedor para que el botón quede debajo de las redes a la derecha -->
     <div class="header-derecha">
       <div class="sociales">
-    <!-- Facebook -->
-    <a href="https://www.facebook.com" target="_blank">
-       <img class="redes" src="./imagen/facebook.png" alt="Facebook">
-    </a>
-    <!-- TikTok -->
-    <a href="https://www.tiktok.com" target="_blank">
-       <img class="redes" src="./imagen/tiktok.png" alt="TikTok">
-    </a>
-    <!-- YouTube -->
-    <a href="https://www.youtube.com" target="_blank">
-       <img class="redes" src="./imagen/youtube.png" alt="YouTube">
-    </a>
-    <!-- Instagram -->
-    <a href="https://www.instagram.com" target="_blank">
-       <img class="redes" src="./imagen/instagram.webp" alt="Instagram">
-    </a>
-</div>
-       <a href="contactos.html" class="btn-contacto-header">Ir a Contactos</a>
+        <!-- Facebook -->
+        <a href="https://www.facebook.com" target="_blank">
+           <img class="redes" src="./imagen/facebook.png" alt="Facebook">
+        </a>
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com" target="_blank">
+           <img class="redes" src="./imagen/tiktok.png" alt="TikTok">
+        </a>
+        <!-- YouTube -->
+        <a href="https://www.youtube.com" target="_blank">
+           <img class="redes" src="./imagen/youtube.png" alt="YouTube">
+        </a>
+        <!-- Instagram -->
+        <a href="https://www.instagram.com" target="_blank">
+           <img class="redes" src="./imagen/instagram.webp" alt="Instagram">
+        </a>
+      </div>
+      <a href="contactos.html" class="btn-contacto-header">Ir a Contactos</a>
     </div>
   </header>
 
-    <nav>
-        <p>La chipa es una comida tradicional de Paraguay, preparada especialmente con almidón y queso</p>
-    </nav>
-
-    <!-- CONTENEDOR PRINCIPAL FLEXBOX (Une section y aside lado a lado) -->
-    <main class="contenedor-principal">
-
-        <!-- SECTION (Columna Izquierda según maqueta) -->
-        <section>
-            <div class="ingredientes">
-                <h2 class="amarillo">Ingredientes</h2>
-                <ul>
-                    <li>5 huevos</li>
-                    <li>200 g grasa de cerdo o aceite</li>
-                    <li>Sal (A gusto)</li>
-                    <li>Anís (A gusto)</li>
-                    <li>1 kg almidón de mandioca</li>
-                    <li>100 ml leche</li>
-                    <li>400 g queso</li>
-                </ul>
-            </div>
-
-            <div class="preparacion">
-                <h2 class="amarillo">Preparación</h2>
-                <ol>
-                    <li>En un bol batimos los huevos con la grasa durante 2 minutos</li>
-                    <li>Agregar la sal y el anís</li>
-                    <li>Amasar hasta integrar todo muy bien y dejar reposar por 30 minutos</li>
-                    <li>Precalentar el horno 250 grados y hornear de 20 a 25 minutos</li>
-                </ol>
-            </div>
-
-            <!-- Fila para las dos fotos inferiores -->
-            <div class="fila-fotos">
-                <div class="foto">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvCEIheRBvIgahzHK3jlerlurqdAOSIq7UdO1q466A&s=10" class="foto-chipa" alt="Imagen no disponible">
-                </div>
-                <div class="foto">
-                    <img src="./imagen/chipa.jpg" class="foto-chipa" alt="Imagen de Chipa tradicional">
-                </div>
-            </div>
-        </section>
-
-        <!-- ASIDE (Columna Derecha según maqueta) -->
-        <aside class="img">
-            <div class="videos">
-                <p>Video receta:</p>
-                <iframe src="https://www.youtube.com/embed/rHAspXmmx_Q?si=0cN_WmwJ_hQL7e7D" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-
-            <div class="videos">
-                <p>Segundo video:</p>
-    <iframe src="https://www.youtube.com/embed/jDJqE2VOPTk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-
-            <div class="videos">
-                <p>Audio de la receta:</p>
-                <audio controls src="./audio/sonido.mp3"></audio>
-            </div>
-        </aside>
-
-    </main>
-
-    <footer>
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d226915.7036184384!2d-56.062049770390125!3d-27.29572411818341!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9457955e5597cfeb%3A0x6ff7d247ff05c071!2sEncarnaci%C3%B3n%2C%20Paraguay!5e0!3m2!1ses!2sar!4v1790814232592!5m2!1ses!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-
-        <div class="sociales">
-      <!-- Facebook -->
-      <a href="https://www.facebook.com" target="_blank">
-         <img class="redes" src="./imagen/facebook.png" alt="Facebook">
-      </a>
-      <!-- TikTok -->
-      <a href="https://www.tiktok.com" target="_blank">
-         <img class="redes" src="./imagen/tiktok.png" alt="TikTok">
-      </a>
-      <!-- YouTube -->
-      <a href="https://www.youtube.com" target="_blank">
-         <img class="redes" src="./imagen/youtube.png" alt="YouTube">
-      </a>
-      <!-- Instagram -->
-      <a href="https://www.instagram.com" target="_blank">
-         <img class="redes" src="./imagen/instagram.webp" alt="Instagram">
-      </a>
+  <nav>
+      <p>La chipa es una comida tradicional de Paraguay, preparada especialmente con almidón y queso</p>
+  </nav>
+  <!-- MENSAJE DE BIENVENIDA AL ENTRAR -->
+  <div class="container mt-3" style="max-width: 1600px;">
+      <div class="alert alert-warning alert-dismissible fade show shadow-sm text-center fw-bold" role="alert" style="background-color: #FFF3B0; color: #4A2E1B; border: 2px solid #E09F3E;">
+          ¡Bienvenido/a a nuestra cocina paraguaya! Descubrí el secreto del auténtico chipá casero.
+          <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+      </div>
   </div>
-       <h2>Web master Karen Benitez</h2>
-    </footer>
 
-    <nav>
-        <ul>
-            <li><a href="https://comidasparaguayas.com/receta-chipa-guazu/" target="_blank">Receta Chipa Guazú</a></li>
-            <li><a href="https://www.recetasnestle.com.py/recetas/sopa-paraguaya" target="_blank">Receta Sopa Paraguaya</a></li>
-            <li><a href="https://cocinarica.com.py/chipa-kavure-asador" target="_blank">Receta Chipa Kaburé</a></li>
-            <li><a href="https://cookpad.com/ar/recetas/16021099" target="_blank">Receta Chipa So'o</a></li>
-        </ul>
-    </nav>
+  <!-- CONTENEDOR PRINCIPAL FLEXBOX (Une section y aside lado a lado) -->
+  <main class="contenedor-principal">
 
+      <!-- SECTION (Columna Izquierda según maqueta) -->
+      <section>
+          <!-- COMPONENTE BOOTSTRAP 1: Badges (Insignias) -->
+          <div class="d-flex gap-2 flex-wrap">
+              <span class="badge rounded-pill text-bg-warning">Tradición Paraguaya</span>
+              <span class="badge rounded-pill text-bg-danger">Horno: 20 a 25 min</span>
+              <span class="badge rounded-pill text-bg-success">Apto Celíacos</span>
+          </div>
+
+          <div class="ingredientes">
+              <h2 class="amarillo">Ingredientes</h2>
+              <ul>
+                  <li>5 huevos</li>
+                  <li>200 g grasa de cerdo o aceite</li>
+                  <li>Sal (A gusto)</li>
+                  <li>Anís (A gusto)</li>
+                  <li>1 kg almidón de mandioca</li>
+                  <li>100 ml leche</li>
+                  <li>400 g queso</li>
+              </ul>
+          </div>
+
+          <div class="preparacion">
+              <h2 class="amarillo">Preparación</h2>
+              <ol>
+                  <li>En un bol batimos los huevos con la grasa durante 2 minutos</li>
+                  <li>Agregar la sal y el anís</li>
+                  <li>Amasar hasta integrar todo muy bien y dejar reposar por 30 minutos</li>
+                  <li>Precalentar el horno 250 grados y hornear de 20 a 25 minutos</li>
+              </ol>
+          </div>
+
+          <!-- COMPONENTE BOOTSTRAP 2: Carrusel con tus dos fotos de Chipa -->
+          <div id="carruselChipa" class="carousel slide rounded overflow-hidden shadow-sm border" data-bs-ride="carousel">
+              <div class="carousel-inner">
+                  <div class="carousel-item active">
+                      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvCEIheRBvIgahzHK3jlerlurqdAOSIq7UdO1q466A&s=10" class="d-block w-100" style="height: 280px; object-fit: cover;" alt="Chipa tradicional 1">
+                  </div>
+                  <div class="carousel-item">
+                      <img src="./imagen/chipa.jpg" class="d-block w-100" style="height: 280px; object-fit: cover;" alt="Imagen de Chipa tradicional">
+                  </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carruselChipa" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carruselChipa" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Siguiente</span>
+              </button>
+          </div>
+      </section>
+
+      <!-- ASIDE (Columna Derecha según maqueta) -->
+      <aside class="img">
+          <div class="videos">
+              <p>Video receta:</p>
+              <iframe src="https://www.youtube.com/embed/rHAspXmmx_Q?si=0cN_WmwJ_hQL7e7D" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+
+          <div class="videos">
+              <p>Segundo video:</p>
+              <iframe src="https://www.youtube.com/embed/jDJqE2VOPTk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+
+          <div class="videos">
+              <p>Audio de la receta:</p>
+              <audio controls src="./audio/sonido.mp3"></audio>
+          </div>
+
+          <!-- COMPONENTE BOOTSTRAP 3: Acordeón con Tips de cocina -->
+          <div class="accordion" id="accordionTips">
+              <div class="accordion-item">
+                  <h2 class="accordion-header">
+                      <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#tip1">
+                          Tip: El secreto del queso
+                      </button>
+                  </h2>
+                  <div id="tip1" class="accordion-collapse collapse show" data-bs-parent="#accordionTips">
+                      <div class="accordion-body">
+                          Para un sabor auténtico usa queso Paraguay fresco, o combina queso Mar del Plata con un poco de queso rallado duro.
+                      </div>
+                  </div>
+              </div>
+              <div class="accordion-item">
+                  <h2 class="accordion-header">
+                      <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#tip2">
+                          ¿Cómo conservarlas?
+                      </button>
+                  </h2>
+                  <div id="tip2" class="accordion-collapse collapse" data-bs-parent="#accordionTips">
+                      <div class="accordion-body">
+                          Puedes freezar las bolitas crudas y llevarlas directo al horno bien caliente sin descongelar.
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </aside>
+
+  </main>
+  <!-- SECCIÓN DE 4 CUADROS CON IMAGEN (Cards de Bootstrap) -->
+  <section id="recetas" class="container my-5" style="max-width: 1450px;">
+      <h2 class="titulo-seccion mb-4">Recetas Paraguayas Similares</h2>
+
+      <div class="row g-4">
+          <!-- Cuadro 1 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm" style="background-color: #FFFBF2; border: 1px solid #E6D5B8;">
+                  <img src="./imagen/guazu.jpg" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Chipa Guazú">
+                  <div class="card-body d-flex flex-column">
+                      <h5 class="card-title fw-bold" style="color: #9E2A2B;">Chipa Guazú</h5>
+                      <p class="card-text flex-grow-1">Pastel salado tradicional elaborado con choclo tierno, queso, huevos y cebolla.</p>
+                      <a href="https://comidasparaguayas.com/receta-chipa-guazu/" target="_blank" class="btn fw-bold mt-2" style="background-color: #E09F3E; color: #3B2313;">Ver receta</a>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Cuadro 2 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm" style="background-color: #FFFBF2; border: 1px solid #E6D5B8;">
+                  <img src="./imagen/sopa.jpg" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Sopa Paraguaya">
+                  <div class="card-body d-flex flex-column">
+                      <h5 class="card-title fw-bold" style="color: #9E2A2B;">Sopa Paraguaya</h5>
+                      <p class="card-text flex-grow-1">Bizcochuelo salado esponjoso hecho a base de harina de maíz, queso y cebolla.</p>
+                      <a href="https://www.recetasnestle.com.py/recetas/sopa-paraguaya" target="_blank" class="btn fw-bold mt-2" style="background-color: #E09F3E; color: #3B2313;">Ver receta</a>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Cuadro 3 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm" style="background-color: #FFFBF2; border: 1px solid #E6D5B8;">
+                  <img src="./imagen/kabure.jpg" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Chipa Kaburé">
+                  <div class="card-body d-flex flex-column">
+                      <h5 class="card-title fw-bold" style="color: #9E2A2B;">Chipa Kaburé</h5>
+                      <p class="card-text flex-grow-1">Masa tradicional de almidón y queso cocida envuelta en un asador sobre las brasas.</p>
+                      <a href="https://cocinarica.com.py/chipa-kavure-asador" target="_blank" class="btn fw-bold mt-2" style="background-color: #E09F3E; color: #3B2313;">Ver receta</a>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Cuadro 4 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm" style="background-color: #FFFBF2; border: 1px solid #E6D5B8;">
+                  <img src="./imagen/soo.jpg" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Chipa So'o">
+                  <div class="card-body d-flex flex-column">
+                      <h5 class="card-title fw-bold" style="color: #9E2A2B;">Chipa So'o</h5>
+                      <p class="card-text flex-grow-1">Bollo tradicional de harina de maíz y almidón relleno de carne vacuna condimentada.</p>
+                      <a href="https://cookpad.com/ar/recetas/16021099" target="_blank" class="btn fw-bold mt-2" style="background-color: #E09F3E; color: #3B2313;">Ver receta</a>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <footer>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d226915.7036184384!2d-56.062049770390125!3d-27.29572411818341!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9457955e5597cfeb%3A0x6ff7d247ff05c071!2sEncarnaci%C3%B3n%2C%20Paraguay!5e0!3m2!1ses!2sar!4v1790814232592!5m2!1ses!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+      <div class="sociales">
+          <!-- Facebook -->
+          <a href="https://www.facebook.com" target="_blank">
+             <img class="redes" src="./imagen/facebook.png" alt="Facebook">
+          </a>
+          <!-- TikTok -->
+          <a href="https://www.tiktok.com" target="_blank">
+             <img class="redes" src="./imagen/tiktok.png" alt="TikTok">
+          </a>
+          <!-- YouTube -->
+          <a href="https://www.youtube.com" target="_blank">
+             <img class="redes" src="./imagen/youtube.png" alt="YouTube">
+          </a>
+          <!-- Instagram -->
+          <a href="https://www.instagram.com" target="_blank">
+             <img class="redes" src="./imagen/instagram.webp" alt="Instagram">
+          </a>
+      </div>
+      <h2>Web master Karen Benitez</h2>
+  </footer>
+
+  </div>
+
+  <nav>
+      <ul>
+          <li><a href="https://comidasparaguayas.com/receta-chipa-guazu/" target="_blank">Receta Chipa Guazú</a></li>
+          <li><a href="https://www.recetasnestle.com.py/recetas/sopa-paraguaya" target="_blank">Receta Sopa Paraguaya</a></li>
+          <li><a href="https://cocinarica.com.py/chipa-kavure-asador" target="_blank">Receta Chipa Kaburé</a></li>
+          <li><a href="https://cookpad.com/ar/recetas/16021099" target="_blank">Receta Chipa So'o</a></li>
+      </ul>
+  </nav>
+
+  <!-- 4. BOOTSTRAP 5.3.3 JS BUNDLE VÍA CDN (incluye Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 </html>
