@@ -383,3 +383,21 @@ footer h2 {
     font-size: 42px;
   }
 }
+/* Estilos de la portada nueva */
+.portada-contenedor {
+  max-width: 1200px;
+}
+
+.portada-tarjeta {
+  background-color: #FFFDF7;
+}
+
+.portada-imagen {
+  height: 260px;
+  object-fit: cover;
+}
+
+.portada-titulo {
+  color: #4A2E1B;
+  font-family: 'Fraunces', serif;
+}
